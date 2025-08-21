@@ -1,0 +1,23 @@
+# Binaries / objects
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+
+# Build dirs
+/build/
+/dist/
+/Debug/
+/Release/
+
+# VS Code (optional: keep if you want to share settings)
+.vscode/
+*.code-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
